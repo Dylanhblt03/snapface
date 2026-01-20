@@ -1,0 +1,59 @@
+// Variables
+$footer-bg: #f8f9fa;
+$footer-border-top: #cfcfcf;
+$logo-size: 60px;
+$transition-speed: 0.3s;
+
+footer {
+  background-color: $footer-bg;
+  border-top: 2px solid $footer-border-top;
+  margin-top: auto;
+  .navbar {
+    background-color: transparent;    
+    .container {
+      max-width: 1200px;
+      ul {
+        margin: 0;    
+        li {
+          position: relative;
+          a {
+            font-weight: 500;
+            transition: all $transition-speed ease;
+            position: relative;
+            display: inline-block;
+            &::after {
+              content: '';
+              position: absolute;
+              width: 0;
+              height: 2px;
+              bottom: -2px;
+              left: 50%;
+              transition: all $transition-speed ease;
+              transform: translateX(-50%);
+            }           
+          }
+        }
+      }
+      .center {
+        a {
+          transition: transform $transition-speed ease;
+          
+          &:hover {
+            transform: scale(1.1) rotate(5deg);
+          }         
+          img {
+            width: $logo-size;
+            height: $logo-size;
+            object-fit: contain;
+            margin-right: 90px;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+            transition: filter $transition-speed ease;
+          }
+          &:hover img {
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+          }
+        }
+      }
+    }
+  }
+}

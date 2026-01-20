@@ -1,0 +1,9 @@
+<div class="container my-5">
+  <div class="row g-4">
+    @for (faceSnap of faceSnaps; track faceSnap.id) {
+      <div class="col-12 col-md-6">
+        <app-face-snap [faceSnap]="faceSnap"></app-face-snap>
+      </div>
+    }
+  </div>
+</div>

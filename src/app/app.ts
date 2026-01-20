@@ -1,12 +1,16 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, OnInit, signal } from '@angular/core';
+import { Menu } from './component/menu/menu';
+import { Footer } from "./component/footer/footer";
+import { SnapList } from './component/snap-list/snap-list';
+import { NewListComponent } from "./component/new-list/new-list";
+
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Menu, Footer, SnapList, NewListComponent],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
 export class App {
-  protected readonly title = signal('snapface');
+
 }

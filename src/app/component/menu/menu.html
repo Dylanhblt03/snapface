@@ -1,0 +1,19 @@
+<header>
+  <nav class="m-3">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="appareil-photo.png" alt="Logo" />
+      </a>
+      <div class="d-inline-block" id="navbarNav">
+        <ul class="navbar fw-bold list-unstyled">
+          @for(menuItem of tableauLiens; track menuItem.id) {
+
+          <li class="nav-item">
+            <a [href]="menuItem.lien" class="nav-link mx-4">{{ menuItem.libelle }}</a>
+          </li>
+          }
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>

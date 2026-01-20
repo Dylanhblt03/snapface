@@ -1,0 +1,29 @@
+<footer>
+  <nav class="navbar shadow-sm py-3 shadow-ms">
+    <div class="container d-flex justify-content-between">
+        <div>
+            <ul class="list-unstyled">
+                @for(menuItem of tableauLiens1; track menuItem.id) {
+                    <li class="my-1">
+                        <a class="fs-5mx-3 text-decoration-none text-dark" aria-current="page" [href]="menuItem.lien">{{menuItem.libelle}}</a>
+                    </li>
+                }
+            </ul>
+        </div>
+        <div class="center">
+            <a class="d-flex align-items-center text-decoration-none" href="/">
+                <img src="appareil-photo.png" alt="Logo">
+            </a>
+        </div>
+        <div class="text-end">
+            <ul class="list-unstyled">
+                @for(menuItem of tableauLiens2; track menuItem.id) {
+                    <li class="my-1">
+                        <a class="mx-3 text-decoration-none text-dark" aria-current="page" [href]="menuItem.lien">{{menuItem.libelle}}</a>
+                    </li>
+                }
+            </ul>
+        </div>
+    </div>
+  </nav>
+</footer>

@@ -1,0 +1,24 @@
+$gradient-start: #645b4c;
+$gradient-end: #a7a6a4;
+$taille-imageH: 300px;
+$taille-imageW: 100%;
+
+.contient {
+    .couleur-text {
+        color: #5f5035;
+    }
+    // .taille-div {
+    //     height: 300px;
+    // }
+    .facesnap-card {
+        .facesnap-header {
+            background: linear-gradient(135deg, $gradient-start 0%, $gradient-end 100%);
+        }
+    .facesnap-image {
+      display: flex;
+      justify-content: center;
+      height: $taille-imageH;
+      width: $taille-imageW;
+    }
+  }
+}
